@@ -16,3 +16,8 @@
 * 2016.09.23 : [공개SW 해커톤](https://github.com/jongkwang/IoTLabs/wiki/%EA%B3%B5%EA%B0%9CSW-%ED%95%B4%EC%BB%A4%ED%86%A4)
 * 2016.09.24 : [공개SW 해커톤 - IoT Labs](https://github.com/jongkwang/IoTLabs/wiki/IoT-Labs---2016.09-Issue-List)
 
+## Convension
+
+* Git comment : [Git comment](https://github.com/jongkwang/IoTLabs/wiki/Convention----Git-comment)
+
+
