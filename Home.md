@@ -15,6 +15,7 @@
 * 2016.01.30 : [회의록(2016.01.30) IoT Labs 발전 방향](https://github.com/jongkwang/IoTLabs/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D(2016.01.30)-IoT-Labs-%EB%B0%9C%EC%A0%84-%EB%B0%A9%ED%96%A5)
 * 2016.09.23 : [공개SW 해커톤](https://github.com/jongkwang/IoTLabs/wiki/%EA%B3%B5%EA%B0%9CSW-%ED%95%B4%EC%BB%A4%ED%86%A4)
 * 2016.09.24 : [공개SW 해커톤 - IoT Labs](https://github.com/jongkwang/IoTLabs/wiki/IoT-Labs---2016.09-Issue-List)
+* 2016.09.27 : [공개SW 해커톤 - IoT Labs](https://github.com/jongkwang/IoTLabs/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D(2016.09.27)---IoT-Labs-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ## Convension
 
