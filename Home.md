@@ -8,6 +8,8 @@
 * 장비 구매 목록 (2016.09) - [2016.09 공개SW 해커톤 구매 장비 목록](https://github.com/jongkwang/IoTLabs/wiki/2016.09-%EA%B3%B5%EA%B0%9CSW-%ED%95%B4%EC%BB%A4%ED%86%A4-%EA%B5%AC%EB%A7%A4-%EC%9E%A5%EB%B9%84-%EB%AA%A9%EB%A1%9D)
 
 
+#### Tutorial
+* [Simple MqttBluePrint Usage](https://github.com/jongkwang/IoTLabs/wiki/Simple-MqttBluePrint-Usage)
 
 
 ## 회의록
