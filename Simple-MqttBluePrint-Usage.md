@@ -1,12 +1,15 @@
 ## 실행 방법
-1. mqtt broker 실행  
+1. Java 디렉토리로 이동 (현재 Java 먼저 구현 중)  
+``cd IoTLabs/Platforms/java`
+
+2. mqtt broker 실행  
 `./gradlew -q start_mqtt_broker`  
 이미 되고 있다면 별도로 실행하실 필요는 없습니다.
 
-2. Sparkjava webserver 실행  
+3. Sparkjava webserver 실행  
 `./gradlew -q run_webserver`
 
-3. mqtt recevier 실행  
+4. mqtt recevier 실행  
 `./gradlew -q register_receivers -Pf=src/main/resources/config/mqtt_receiver.json`  
 `mqtt_receiver.json` 파일에 적절한 값을 넣어줘야 합니다.  
 ```
