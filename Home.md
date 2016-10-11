@@ -6,7 +6,7 @@
 * 통신 프로토콜 - [사물인터넷 프로토콜 정리](https://github.com/jongkwang/IoTLabs/wiki/%ED%86%B5%EC%8B%A0---%EC%82%AC%EB%AC%BC%EC%9D%B8%ED%84%B0%EB%84%B7-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C-%EC%A0%95%EB%A6%AC)
 * IoT Labs Issue List - [2016.09 Issue List](https://github.com/jongkwang/IoTLabs/wiki/IoT-Labs---2016.09-Issue-List)
 * 장비 구매 목록 (2016.09) - [2016.09 공개SW 해커톤 구매 장비 목록](https://github.com/jongkwang/IoTLabs/wiki/2016.09-%EA%B3%B5%EA%B0%9CSW-%ED%95%B4%EC%BB%A4%ED%86%A4-%EA%B5%AC%EB%A7%A4-%EC%9E%A5%EB%B9%84-%EB%AA%A9%EB%A1%9D)
-
+* [Git Branch 전략](http://dogfeet.github.io/articles/2011/a-successful-git-branching-model.html)
 
 #### Tutorial
 * [Simple MqttBluePrint Usage](https://github.com/jongkwang/IoTLabs/wiki/Simple-MqttBluePrint-Usage)
